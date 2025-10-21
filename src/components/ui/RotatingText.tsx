@@ -202,7 +202,7 @@ const RotatingText = forwardRef<RotatingTextRef, RotatingTextProps>(
     useEffect(() => {
       if (!auto) return;
       const intervalId = setInterval(next, rotationInterval);
-      return () => clearInterval(intervalId);
+      return () => { clearInterval(intervalId); };
     }, [next, rotationInterval, auto]);
 
     return (

@@ -1,0 +1,72 @@
+diff --git a/src/app/list-soal/components/ExpandableCard.tsx b/src/app/list-soal/components/ExpandableCard.tsx
+--- a/src/app/list-soal/components/ExpandableCard.tsx
++++ b/src/app/list-soal/components/ExpandableCard.tsx
+@@ -24,1 +24,1 @@
+-            onClick={() => router.push(`/soal/${quiz.id}`)}
++            onClick={() => { router.push(`/soal/${quiz.id}`); }}
+diff --git a/src/app/dashboard/components/QuizScrollItem.tsx b/src/app/dashboard/components/QuizScrollItem.tsx
+--- a/src/app/dashboard/components/QuizScrollItem.tsx
++++ b/src/app/dashboard/components/QuizScrollItem.tsx
+@@ -25,1 +25,1 @@
+-      onClick={() => router.push(`/soal/${id}`)}
++      onClick={() => { router.push(`/soal/${id}`); }}
+diff --git a/src/app/(auth)/register/page.tsx b/src/app/(auth)/register/page.tsx
+--- a/src/app/(auth)/register/page.tsx
++++ b/src/app/(auth)/register/page.tsx
+@@ -87,1 +87,1 @@
+-                      onBlur={() => setActiveInput(null)}
++                      onBlur={() => { setActiveInput(null); }}
+@@ -112,1 +112,1 @@
+-                      onClick={() => setShowPassword(!showPassword)}
++                      onClick={() => { setShowPassword(!showPassword); }}
+diff --git a/src/app/dashboard/page.tsx b/src/app/dashboard/page.tsx
+--- a/src/app/dashboard/page.tsx
++++ b/src/app/dashboard/page.tsx
+@@ -63,1 +63,1 @@
+-            onChange={(e) => setSearchTerm(e.target.value)}
++            onChange={(e) => { setSearchTerm(e.target.value); }}
+diff --git a/src/app/soal/[id]/page.tsx b/src/app/soal/[id]/page.tsx
+--- a/src/app/soal/[id]/page.tsx
++++ b/src/app/soal/[id]/page.tsx
+@@ -41,1 +41,1 @@
+-    return () => clearInterval(timer);
++    return () => { clearInterval(timer); };
+@@ -181,1 +181,1 @@
+-              onClick={() => setCurrentQuestionIndex((prev) => prev - 1)}
++              onClick={() => { setCurrentQuestionIndex((prev) => prev - 1); }}
+@@ -189,1 +189,1 @@
+-              onClick={() => setCurrentQuestionIndex((prev) => prev + 1)}
++              onClick={() => { setCurrentQuestionIndex((prev) => prev + 1); }}
+@@ -218,1 +218,1 @@
+-            onClick={() => setIsActiveNavigation((prev) => !prev)}
++            onClick={() => { setIsActiveNavigation((prev) => !prev); }}
+@@ -245,1 +245,1 @@
+-                  onClick={() => setCurrentQuestionIndex(index)}
++                  onClick={() => { setCurrentQuestionIndex(index); }}
+diff --git a/src/components/ui/Typography.tsx b/src/components/ui/Typography.tsx
+--- a/src/components/ui/Typography.tsx
++++ b/src/components/ui/Typography.tsx
+@@ -60,1 +60,1 @@
+-  const Component = as || "p";
++  const Component = as ?? "p";
+diff --git a/src/components/ui/RotatingText.tsx b/src/components/ui/RotatingText.tsx
+--- a/src/components/ui/RotatingText.tsx
++++ b/src/components/ui/RotatingText.tsx
+@@ -205,1 +205,1 @@
+-      return () => clearInterval(intervalId);
++      return () => { clearInterval(intervalId); };
+diff --git a/src/app/(auth)/login/page.tsx b/src/app/(auth)/login/page.tsx
+--- a/src/app/(auth)/login/page.tsx
++++ b/src/app/(auth)/login/page.tsx
+@@ -89,1 +89,1 @@
+-                      onBlur={() => setActiveInput(null)}
++                      onBlur={() => { setActiveInput(null); }}
+@@ -114,1 +114,1 @@
+-                      onClick={() => setShowPassword(!showPassword)}
++                      onClick={() => { setShowPassword(!showPassword); }}
+diff --git a/src/components/layouts/Navbar.tsx b/src/components/layouts/Navbar.tsx
+--- a/src/components/layouts/Navbar.tsx
++++ b/src/components/layouts/Navbar.tsx
+@@ -40,1 +40,1 @@
+-            onClick={() => setIsMenuOpen((prev) => !prev)}
++            onClick={() => { setIsMenuOpen((prev) => !prev); }}

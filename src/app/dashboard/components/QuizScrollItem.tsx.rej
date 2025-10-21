@@ -1,0 +1,5 @@
+--- src/app/dashboard/components/QuizScrollItem.tsx
++++ src/app/dashboard/components/QuizScrollItem.tsx
+@@ -25 +25 @@
+-      onClick={() => router.push(`/soal/${id}`)}
++      onClick={() => { router.push(`/soal/${id}`); }}

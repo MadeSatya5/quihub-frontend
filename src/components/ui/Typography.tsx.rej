@@ -1,0 +1,5 @@
+--- src/components/ui/Typography.tsx
++++ src/components/ui/Typography.tsx
+@@ -60 +60 @@
+-  const Component = as || "p";
++  const Component = as ?? "p";
