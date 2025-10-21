@@ -1,0 +1,17 @@
+--- src/app/soal/[id]/page.tsx
++++ src/app/soal/[id]/page.tsx
+@@ -41 +41 @@
+-    return () => clearInterval(timer);
++    return () => { clearInterval(timer); };
+@@ -181 +181 @@
+-              onClick={() => setCurrentQuestionIndex((prev) => prev - 1)}
++              onClick={() => { setCurrentQuestionIndex((prev) => prev - 1); }}
+@@ -189 +189 @@
+-              onClick={() => setCurrentQuestionIndex((prev) => prev + 1)}
++              onClick={() => { setCurrentQuestionIndex((prev) => prev + 1); }}
+@@ -218 +218 @@
+-            onClick={() => setIsActiveNavigation((prev) => !prev)}
++            onClick={() => { setIsActiveNavigation((prev) => !prev); }}
+@@ -245 +245 @@
+-                  onClick={() => setCurrentQuestionIndex(index)}
++                  onClick={() => { setCurrentQuestionIndex(index); }}

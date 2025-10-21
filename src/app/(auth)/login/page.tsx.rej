@@ -1,0 +1,8 @@
+--- src/app/(auth)/login/page.tsx
++++ src/app/(auth)/login/page.tsx
+@@ -89 +89 @@
+-                      onBlur={() => setActiveInput(null)}
++                      onBlur={() => { setActiveInput(null); }}
+@@ -114 +114 @@
+-                      onClick={() => setShowPassword(!showPassword)}
++                      onClick={() => { setShowPassword(!showPassword); }}

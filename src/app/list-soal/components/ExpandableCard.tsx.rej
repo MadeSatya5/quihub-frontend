@@ -1,0 +1,5 @@
+--- src/app/list-soal/components/ExpandableCard.tsx
++++ src/app/list-soal/components/ExpandableCard.tsx
+@@ -24 +24 @@
+-            onClick={() => router.push(`/soal/${quiz.id}`)}
++            onClick={() => { router.push(`/soal/${quiz.id}`); }}
